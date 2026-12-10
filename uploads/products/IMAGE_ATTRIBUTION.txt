@@ -1,0 +1,58 @@
+Image: hdmi_cable_commons.jpg
+Title: Computer HDMI cable (2026)
+Author: Gpkp (Wikimedia Commons)
+Source: https://commons.wikimedia.org/wiki/File:Computer_HDMI_cable_(2026).jpg
+License: Creative Commons Attribution-ShareAlike 4.0 International
+License URL: https://creativecommons.org/licenses/by-sa/4.0/
+
+Image: extender_hdbaset.png
+Title: HDBaseT-Lite Technology HDMI Extender Receiver
+Author: HDBaseT
+Source: https://commons.wikimedia.org/wiki/File:HDBaseT-Lite_Technology_HDMI_Extender_Receiver.png
+License: Creative Commons Attribution-ShareAlike 4.0 International
+License URL: https://creativecommons.org/licenses/by-sa/4.0/
+
+Image: laptop_sample.svg
+Title: Black laptop computer open frontal
+Author: OpenClipart-Vectors
+Source: https://commons.wikimedia.org/wiki/File:Black_laptop_computer_open_frontal.svg
+License: CC0 1.0 Public Domain Dedication
+License URL: https://creativecommons.org/publicdomain/zero/1.0/
+
+Image: lg_remote_regular.jpg
+Title: LG remote control MKJ39170805 20100713
+Author: Emilian Robert Vicol
+Source: https://commons.wikimedia.org/wiki/File:LG_remote_control_MKJ39170805_20100713.jpg
+License: Creative Commons Attribution 2.0
+License URL: https://creativecommons.org/licenses/by/2.0/
+
+Image: lg_remote_bluetooth.jpg
+Title: LG Magic Remote Model MR23GN
+Author: TaurusEmerald
+Source: https://commons.wikimedia.org/wiki/File:LG_Magic_Remote_Model_MR23GN.jpg
+License: Creative Commons Attribution-ShareAlike 4.0 International
+License URL: https://creativecommons.org/licenses/by-sa/4.0/
+
+Image: router_sample.jpg
+Title: Wifi Router
+Author: s_pixels
+Source: https://www.flickr.com/photos/82701576@N03/16199008854
+License: Creative Commons Attribution 2.0
+License URL: https://creativecommons.org/licenses/by/2.0/
+
+Image: camera_webcam_sample.jpg
+Title: Fancy webcam on computer screen
+Author: Peter Placzek
+Source: https://commons.wikimedia.org/wiki/File:Fancy_webcam_on_computer_screen.jpg
+License: Creative Commons Attribution-ShareAlike 4.0 International
+License URL: https://creativecommons.org/licenses/by-sa/4.0/
+
+Image: heat_gun_generic.jpg
+Title: Heat Gun (2983453188)
+Author: Joe Loong
+Source: https://commons.wikimedia.org/wiki/File:Heat_Gun_(2983453188).jpg
+License: Creative Commons Attribution-ShareAlike 2.0
+License URL: https://creativecommons.org/licenses/by-sa/2.0/
+
+Images: splitter_1out4.svg, splitter_1out2.svg, remote_generic.svg, tablet_generic.svg
+Created as simple illustrative diagrams for this product catalog; no external source.

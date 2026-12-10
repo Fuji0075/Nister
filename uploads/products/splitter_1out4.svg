@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420">
+  <rect width="640" height="420" rx="28" fill="#f3f6fb"/>
+  <text x="320" y="58" text-anchor="middle" fill="#17324d" font-family="Arial,sans-serif" font-size="27" font-weight="700">HDMI SPLITTER</text>
+  <text x="320" y="91" text-anchor="middle" fill="#587086" font-family="Arial,sans-serif" font-size="20">1 IN / 4 OUT</text>
+  <rect x="74" y="130" width="492" height="205" rx="26" fill="#202c39"/>
+  <rect x="92" y="146" width="456" height="173" rx="18" fill="#293949"/>
+  <text x="320" y="190" text-anchor="middle" fill="#ffffff" font-family="Arial,sans-serif" font-size="24" font-weight="700">HDMI 1 x 4</text>
+  <text x="176" y="251" text-anchor="middle" fill="#c6d6e5" font-family="Arial,sans-serif" font-size="15">IN</text>
+  <rect x="132" y="265" width="88" height="27" rx="8" fill="#111820" stroke="#9eb3c6" stroke-width="3"/>
+  <circle cx="248" cy="279" r="6" fill="#32c48d"/>
+  <text x="398" y="251" text-anchor="middle" fill="#c6d6e5" font-family="Arial,sans-serif" font-size="15">OUT x 4</text>
+  <g fill="#111820" stroke="#9eb3c6" stroke-width="3">
+    <rect x="316" y="265" width="48" height="27" rx="7"/>
+    <rect x="374" y="265" width="48" height="27" rx="7"/>
+    <rect x="432" y="265" width="48" height="27" rx="7"/>
+    <rect x="490" y="265" width="48" height="27" rx="7"/>
+  </g>
+  <text x="320" y="378" text-anchor="middle" fill="#587086" font-family="Arial,sans-serif" font-size="15">Illustrative product diagram</text>
+</svg>

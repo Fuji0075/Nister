@@ -18,7 +18,7 @@ if (request_method_is_post()) {
     verify_csrf_or_die();
 
     $action = (string) ($_POST['action'] ?? '');
-    if ($action === 'delete') {
+    if ($action === 'delete') { 
         $id = (int) ($_POST['id'] ?? 0);
         if ($id > 0) {
             $stmt = $pdo->prepare('UPDATE products SET is_active = 0 WHERE id = :id');
@@ -38,12 +38,8 @@ $where = 'p.is_active = 1';
 $params = [];
 
 if ($search !== '') {
-    $where .= ' AND (p.name LIKE :name_q OR p.sku LIKE :sku_q OR p.barcode LIKE :barcode_q OR p.default_lot_no LIKE :lot_q)';
-    $searchPattern = '%' . $search . '%';
-    $params['name_q'] = $searchPattern;
-    $params['sku_q'] = $searchPattern;
-    $params['barcode_q'] = $searchPattern;
-    $params['lot_q'] = $searchPattern;
+    $where .= ' AND (p.name LIKE :q OR p.sku LIKE :q OR p.barcode LIKE :q OR p.default_lot_no LIKE :q)';
+    $params['q'] = '%' . $search . '%';
 }
 
 $sql = "
@@ -70,16 +66,6 @@ $sql = "
 $stmt = $pdo->prepare($sql);
 $stmt->execute($params);
 $products = $stmt->fetchAll();
-
-$officialProductPages = [
-    'DEW-DRILL-001' => 'https://www.dewalt.co.uk/en-gb/product/dcd85mp2t-gb/dewalt-x-mclaren-f1-team-18v-xr-brushless-hammer-drill-driver-2-5ah-batteries',
-    'DEW-WOOD-BIT-001' => 'https://www.dewalt.co.uk/en-gb/search?query=wood%20drill%20bit',
-    'DEW-SCREWDRIVER-001' => 'https://www.dewalt.co.uk/en-gb/search?query=mclaren%20screwdriver%20set',
-    'DEW-MASONRY-BIT-001' => 'https://www.dewalt.co.uk/en-gb/search?query=masonry%20drill%20bit',
-    'DEW-BAT-POWERSTACK-001' => 'https://www.dewalt.co.uk/en-gb/product/dcbp034-xj/18v-xr-powerstack-compact-battery',
-    'DEW-CHARGER-001' => 'https://www.dewalt.co.uk/en-gb/search?query=18v%20xr%20battery%20charger',
-    'DEW-KIT-5AH-001' => 'https://www.dewalt.com/en-us/product/dcb205c/20v-max-5ah-starter-kit',
-];
 
 $pageTitle = 'สินค้า';
 require_once __DIR__ . '/templates/header.php';
@@ -129,9 +115,7 @@ require_once __DIR__ . '/templates/header.php';
                         <tr>
                             <td class="image-cell">
                                 <?php if (!empty($row['image_path'])): ?>
-                                    <a class="product-image-link" href="<?= h($row['image_path']) ?>" aria-label="ดูรูปสินค้า <?= h($row['name']) ?>">
-                                        <img class="product-thumb" src="<?= h($row['image_path']) ?>" alt="<?= h($row['name']) ?>">
-                                    </a>
+                                    <img class="product-thumb" src="<?= h($row['image_path']) ?>" alt="<?= h($row['name']) ?>">
                                 <?php else: ?>
                                     <span class="img-placeholder">ไม่มีรูป</span>
                                 <?php endif; ?>
@@ -141,16 +125,6 @@ require_once __DIR__ . '/templates/header.php';
                             <td><code><?= h((string) ($row['default_lot_no'] ?: '-')) ?></code></td>
                             <td>
                                 <?= h($row['name']) ?>
-                                <?php if (isset($officialProductPages[$row['sku']])): ?>
-                                    <div>
-                                        <a
-                                            class="manufacturer-image-link"
-                                            href="<?= h($officialProductPages[$row['sku']]) ?>"
-                                            target="_blank"
-                                            rel="noopener noreferrer"
-                                        >ดูรูปจริงบนเว็บ DEWALT</a>
-                                    </div>
-                                <?php endif; ?>
                                 <?php if ($isLow): ?>
                                     <span class="badge badge-out">สต็อกต่ำ</span>
                                 <?php endif; ?>
@@ -169,7 +143,7 @@ require_once __DIR__ . '/templates/header.php';
                                         <?= csrf_field() ?>
                                         <input type="hidden" name="action" value="delete">
                                         <input type="hidden" name="id" value="<?= (int) $row['id'] ?>">
-                                        <button type="submit" class="btn btn-danger btn-small">เก็บข้อมูล</button>
+                                        <button type="submit" class="btn btn-danger btn-small">ลบ</button>
                                     </form>
                                 </div>
                             </td>
